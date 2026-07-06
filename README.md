@@ -1,3 +1,5 @@
+> **Note:** This repository contains only one module of a larger rocket project developed by the student group RocKIT at the Karlsruhe Institute of Technology (KIT). The overall project focuses on the development of a small vertical takeoff and landing (VTVL) rocket powered by an ethanol–nitrous oxide (N₂O) propulsion system.
+
 # Dropper State Estimator
 
 The estimator is based on the PX4 estimator, which is a robust professional estimator. The implementation has the following features:
