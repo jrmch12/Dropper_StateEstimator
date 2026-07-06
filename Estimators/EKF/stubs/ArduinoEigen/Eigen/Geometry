@@ -1,0 +1,6 @@
+/**
+ * Stub: ArduinoEigen/Eigen/Geometry
+ * Desktop/MEX replacement — redirects to system Eigen Geometry module.
+ */
+#pragma once
+#include <Eigen/Geometry>

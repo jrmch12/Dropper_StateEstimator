@@ -1,0 +1,29 @@
+test_EKF_accelerometer 2 0.627814
+test_EKF_airspeed 2 0.147834
+test_EKF_basics 0 0
+test_EKF_externalVision 2 0.14631
+test_EKF_fake_pos 2 0.125728
+test_EKF_flow 2 0.174059
+test_EKF_flow_generated 2 0.00704386
+test_EKF_gyroscope 2 0.295333
+test_EKF_fusionLogic 2 0.435423
+test_EKF_gps 0 0
+test_EKF_gnss_yaw 2 0.452189
+test_EKF_gnss_yaw_gen 2 0.00622037
+test_EKF_height_fusion 2 0.585355
+test_EKF_imuSampling 2 0.00989447
+test_EKF_initialization 2 0.173974
+test_EKF_mag 2 0.17419
+test_EKF_mag_decl_gen 2 0.00715695
+test_EKF_measurementSamp 2 0.00397766
+test_EKF_terrain 2 0.157857
+test_EKF_utils 2 0.00720402
+test_EKF_withReplayData 2 0.200567
+test_EKF_yaw_estimator 2 0.0192156
+test_EKF_yaw_fusion_gen 2 0.00690237
+test_SensorRangeFinder 2 0.00489743
+test_EKF_drag_fusion 2 0.530811
+test_EKF_grounded 2 0.138064
+---
+test_EKF_basics
+test_EKF_gps
